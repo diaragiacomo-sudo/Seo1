@@ -1,0 +1,6 @@
+{
+  "name": "SEO Article Creator",
+  "description": "Crea articoli ottimizzati SEO in tempo reale con suggerimenti di keyword, analisi della leggibilità e ottimizzazione automatica dell'alt text delle immagini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
